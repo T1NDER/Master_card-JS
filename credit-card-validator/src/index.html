@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Credit Card Validator</title>
+</head>
+<body>
+  <div class="container">
+    <h1>Валидатор кредитных карт</h1>
+    
+    <div class="card-preview">
+      <div class="card">
+        <div class="card-chip"></div>
+        <div class="card-number" id="card-display">#### #### #### ####</div>
+        <div class="card-info">
+          <span class="card-label">Платежная система:</span>
+          <span class="card-system" id="system-display">Неизвестно</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="input-group">
+      <label for="card-input">Номер карты</label>
+      <input 
+        type="text" 
+        id="card-input" 
+        placeholder="0000 0000 0000 0000"
+        maxlength="19"
+        autocomplete="off"
+      />
+    </div>
+
+    <div class="status" id="status-display"></div>
+
+    <div class="test-cards">
+      <h3>Тестовые номера карт</h3>
+      <ul>
+        <li><strong>Visa:</strong> 4532015112830366</li>
+        <li><strong>Mastercard:</strong> 5425233430109903</li>
+        <li><strong>МИР:</strong> 2200123456789012</li>
+        <li><strong>Amex:</strong> 374245455400126</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
